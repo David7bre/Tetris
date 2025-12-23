@@ -1,0 +1,62 @@
+:root {
+  /* Ozadje */
+  --bg-main: #0f1220;
+  --bg-board: #151933;
+  --bg-panel: #1b2045;
+  --ui-light: #f1f3ff;
+
+  /* Mreža in robovi */
+  --border-board: #2a2f5a;
+  --grid-line: #24285a;
+
+  /* Tetromino barve (dark pastel) */
+  --tetris-i: #6ecbff; /* modra */
+  --tetris-o: #ffe28a; /* rumena */
+  --tetris-t: #c7a4ff; /* vijolična */
+  --tetris-s: #7fe0b3; /* zelena */
+  --tetris-z: #ff8fa3; /* roza */
+  --tetris-j: #8fa2ff; /* indigo */
+  --tetris-l: #ffb977; /* oranžna */
+
+  /* Senčenje kock */
+  --block-highlight: rgba(255, 255, 255, 0.12);
+  --block-shadow: rgba(0, 0, 0, 0.45);
+
+  /* UI besedilo */
+  --text-primary: #e6e8ff;
+  --text-secondary: #aab0ff;
+  --text-tertiary: #5a5f87;
+
+  /* Akcenti */
+  --accent: #9f86ff;
+  --danger: #ff6b81;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-primary);
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-main);
+}
+
+.main-layout {
+  height: 900px;
+  display: grid;
+  grid-template-columns: 250px 450px 250px;
+  grid-template-rows: auto;
+  grid-template-areas: 'left-sidebar game-container right-sidebar';
+  gap: 10px;
+}

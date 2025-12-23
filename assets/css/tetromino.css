@@ -1,0 +1,39 @@
+.cell {
+  border-radius: 5px;
+  border: 1px solid var(--grid-line);
+
+  &.blue {
+    background-color: var(--tetris-i);
+    border: 2px solid color-mix(in srgb, var(--tetris-i) 70%, black 30%);
+  }
+
+  &.yellow {
+    background-color: var(--tetris-o);
+    border: 2px solid color-mix(in srgb, var(--tetris-o) 70%, black 30%);
+  }
+
+  &.purple {
+    background-color: var(--tetris-t);
+    border: 2px solid color-mix(in srgb, var(--tetris-t) 70%, black 30%);
+  }
+
+  &.green {
+    background-color: var(--tetris-s);
+    border: 2px solid color-mix(in srgb, var(--tetris-s) 70%, black 30%);
+  }
+
+  &.red {
+    background-color: var(--tetris-z);
+    border: 2px solid color-mix(in srgb, var(--tetris-z) 70%, black 30%);
+  }
+
+  &.indigo {
+    background-color: var(--tetris-j);
+    border: 2px solid color-mix(in srgb, var(--tetris-j) 70%, black 30%);
+  }
+
+  &.orange {
+    background-color: var(--tetris-l);
+    border: 2px solid color-mix(in srgb, var(--tetris-l) 70%, black 30%);
+  }
+}

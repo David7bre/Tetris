@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Tetris</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="./assets/css/main.css" />
+    <link rel="stylesheet" href="./assets/css/index.css" />
+    <link rel="stylesheet" href="./assets/css/tetromino.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <script type="module" src="./assets/js/init.js"></script>
+    <script type="module" src="./assets/js/initialize-grid.js"></script>
+  </head>
+  <body>
+    <div class="main-layout">
+      <div class="left-sidebar">
+        <div class="display">
+          <h1 id="hold-block-display">Hold</h1>
+          <div>
+            <h2>123123</h2>
+          </div>
+        </div>
+        <div class="stats-container">
+          <div class="display">
+            <h1 id="highscore-display">Highscore</h1>
+            <div>
+              <h2>123123</h2>
+            </div>
+          </div>
+          <div class="game-stats-container">
+            <div class="display">
+              <h1 id="level-display">Level</h1>
+              <div>
+                <h2>s</h2>
+              </div>
+            </div>
+            <div class="display">
+              <h1 id="score-display">Score</h1>
+              <div>
+                <h2>s</h2>
+              </div>
+            </div>
+            <div class="display">
+              <h1 id="lines-display">Lines</h1>
+              <div>
+                <h2>0</h2>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="game-container">
+        <div class="cell"></div>
+      </div>
+      <div class="right-sidebar">
+        <div class="display">
+          <h1 id="next-blocks-display">Next</h1>
+          <div>
+            <h2>123123</h2>
+          </div>
+        </div>
+        <div class="game-btns-container">
+          <button id="pause-btn">Pause ⏸</button>
+          <button id="reset-btn" class="reset">
+            <img src="./assets/images/restart-icon.png" alt="restart-icon" />
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
